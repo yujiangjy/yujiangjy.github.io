@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. candidate in the Department of Computer Science and Engineering (CSE) at The Chinese University of Hong Kong (CUHK), under the supervision of Prof. John C.S. Lui (ACM/IEEE Fellow). Before joining CUHK, I received my Bachelor's degree in Statistics from the School of Mathematics, Sun Yat-sen University in 2025.
+I am a Ph.D. candidate in the [Department of Computer Science and Engineering (CSE)](https://www.cse.cuhk.edu.hk/) at [The Chinese University of Hong Kong (CUHK)](https://www.cuhk.edu.hk/english/index.html), under the supervision of [Prof. John C.S. Lui](https://www.cse.cuhk.edu.hk/~cslui/) (ACM/IEEE Fellow). Before joining CUHK, I received my Bachelor's degree in Statistics from the [School of Mathematics](https://math.sysu.edu.cn/), [Sun Yat-sen University](https://www.sysu.edu.cn/) in 2025.
 
 Research
 ======
@@ -21,8 +21,8 @@ My research interests include:
 Teaching
 ======
 
-* CSCI2040: Introduction to Python, The Chinese University of Hong Kong, Fall 2025
-* ENGG1110: Problem Solving by Programming, The Chinese University of Hong Kong, Spring 2026
+* CSCI2040: Introduction to Python, [The Chinese University of Hong Kong](https://www.cuhk.edu.hk/english/index.html), Fall 2025
+* ENGG1110: Problem Solving by Programming, [The Chinese University of Hong Kong](https://www.cuhk.edu.hk/english/index.html), Spring 2026
 
 Awards
 ======
@@ -36,4 +36,4 @@ Contact
 
 * GitHub: [yujiangjy](https://github.com/yujiangjy)
 * Location: Shatin, Hong Kong SAR
-* Email: TODO
+* Email: [yjiangxb@gmail.com](mailto:yjiangxb@gmail.com)

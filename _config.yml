@@ -23,14 +23,14 @@ repository               : "yujiangjy/yujiangjy.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           :
+  avatar           : "YuJiang.jpg"
   name             : "Yu Jiang"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. Candidate at CUHK"
   location         : "Shatin, Hong Kong SAR"
   employer         : "Department of Computer Science and Engineering, The Chinese University of Hong Kong"
   uri              : # URL
-  email            : # TODO: Add a public email address when ready.
+  email            : "yjiangxb@gmail.com"
 
   # Academic websites
   academia         : # URL
