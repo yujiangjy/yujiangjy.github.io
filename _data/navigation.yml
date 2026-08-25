@@ -14,9 +14,10 @@ main:
   - title: "Teaching"
     url: /teaching/
 
-  # Publications and CV are intentionally hidden for now.
-  # Re-enable these links when public papers and a finished CV are ready.
+  # Publications is intentionally hidden for now.
+  # Re-enable this link when public papers are ready.
   # - title: "Publications"
   #   url: /publications/
-  # - title: "CV"
-  #   url: /cv/
+
+  - title: "CV"
+    url: /files/Yu_Jiang_CV.pdf
